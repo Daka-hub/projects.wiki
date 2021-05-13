@@ -1,1 +1,1 @@
-For Support, contact me down in comments
+For Support, contact me on [DISCORD](https://discord.io/davidscript)
