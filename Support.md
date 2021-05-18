@@ -1,1 +1,0 @@
-For Support, contact me on [DISCORD](https://discord.io/davidscript)
