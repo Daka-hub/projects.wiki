@@ -1,1 +1,0 @@
-Discord Link: [CLICK ](https://discord.io/davidscript)
